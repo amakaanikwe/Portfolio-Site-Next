@@ -1,0 +1,72 @@
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.field label {
+  color: var(--color-white);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  border: 1px solid rgb(252 254 255 / 45%);
+  border-radius: 3px;
+  background: rgb(252 254 255 / 8%);
+  color: var(--color-white);
+}
+
+.field input {
+  min-height: 48px;
+  padding: 0.65rem 0.8rem;
+}
+
+.field textarea {
+  min-height: 140px;
+  padding: 0.8rem;
+  resize: vertical;
+}
+
+.footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+}
+
+.feedback {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.feedbackSuccess {
+  color: #b7f0c0;
+}
+
+.feedbackError {
+  color: #ffd1c9;
+}
+
+@media (max-width: 480px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}

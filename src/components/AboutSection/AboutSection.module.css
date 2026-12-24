@@ -1,0 +1,26 @@
+.section {
+  display: grid;
+  justify-items: center;
+  padding: clamp(4rem, 8vw, 7rem) 1.5rem;
+  background: var(--color-slate);
+}
+
+.card {
+  width: min(780px, 100%);
+  padding: clamp(1.5rem, 5vw, 3.5rem);
+  border: 1px solid rgb(245 222 179 / 65%);
+  border-radius: 14px;
+  text-align: center;
+}
+
+.card h2 {
+  margin-bottom: 1.3rem;
+  color: var(--color-white);
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.story {
+  margin-bottom: 0;
+  color: #f6f2e9;
+  font-size: clamp(1rem, 1.8vw, 1.15rem);
+}

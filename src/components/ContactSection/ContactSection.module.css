@@ -1,0 +1,51 @@
+.section {
+  padding: clamp(4rem, 8vw, 7rem) 1.5rem;
+  background:
+    linear-gradient(90deg, rgb(6 23 29 / 94%), rgb(6 23 29 / 85%)),
+    url("https://www.dropbox.com/s/iugm23ankc88e1e/landingImage_test2.jpg?raw=1")
+      center / cover no-repeat,
+    var(--color-deep-teal);
+  color: var(--color-white);
+}
+
+.inner {
+  display: grid;
+  width: min(var(--content-width), 100%);
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2.5rem, 7vw, 6rem);
+  margin: 0 auto;
+}
+
+.intro h2 {
+  margin-bottom: 1rem;
+  color: var(--color-white);
+  font-size: clamp(2rem, 4vw, 3rem);
+  text-transform: uppercase;
+}
+
+.description {
+  max-width: 28rem;
+  color: var(--color-muted);
+}
+
+.address {
+  display: grid;
+  gap: 0.5rem;
+  margin-top: 2rem;
+  color: var(--color-muted);
+  font-style: normal;
+}
+
+.address a {
+  width: fit-content;
+  color: var(--color-wheat);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 680px) {
+  .inner {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
