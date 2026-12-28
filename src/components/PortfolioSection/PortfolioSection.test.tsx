@@ -27,12 +27,22 @@ describe("PortfolioSection", () => {
       ).not.toBeNull();
     }
 
-    expect(
-      screen
-        .getByRole("link", {
-          name: "Source code for Brooklyn Brew (opens in a new tab)",
-        })
-        .getAttribute("href"),
-    ).toBe(projects[0].sourceUrl);
+    const sourceLink = screen.getByRole("link", {
+      name: "Source code for Brooklyn Brew (opens in a new tab)",
+    });
+    expect(sourceLink.getAttribute("href")).toBe(projects[0].sourceUrl);
+    expect(sourceLink.className).toContain("sourceLink");
+    expect(sourceLink.querySelector(".visually-hidden")?.textContent).toBe(
+      "Source code",
+    );
+
+    const liveLink = screen.getByRole("link", {
+      name: "Live project Brooklyn Brew (opens in a new tab)",
+    });
+    expect(liveLink.getAttribute("href")).toBe(projects[0].liveUrl);
+    expect(liveLink.className).toContain("liveLink");
+    expect(liveLink.querySelector(".visually-hidden")?.textContent).toBe(
+      "Live project",
+    );
   });
 });

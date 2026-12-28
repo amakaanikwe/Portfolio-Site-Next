@@ -45,20 +45,22 @@ export default function PortfolioSection() {
                 </div>
                 <div className={styles.actions}>
                   <a
+                    className={styles.sourceLink}
                     href={project.sourceUrl}
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`Source code for ${project.name} (opens in a new tab)`}
                   >
-                    Source code
+                    <span className="visually-hidden">Source code</span>
                   </a>
                   <a
+                    className={styles.liveLink}
                     href={project.liveUrl}
                     target="_blank"
                     rel="noreferrer"
                     aria-label={`Live project ${project.name} (opens in a new tab)`}
                   >
-                    Live project
+                    <span className="visually-hidden">Live project</span>
                   </a>
                 </div>
               </article>
