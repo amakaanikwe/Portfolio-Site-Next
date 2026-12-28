@@ -3,7 +3,7 @@ import styles from "./SiteFooter.module.css";
 export default function SiteFooter() {
   return (
     <footer className={styles.footer}>
-      <a className={styles.topLink} href="#landing">
+      <a className={styles.topLink} href="#landing" aria-label="Back to top">
         <span aria-hidden="true">↑</span>
       </a>
       <a

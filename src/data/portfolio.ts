@@ -32,7 +32,7 @@ type ResumeExperience = {
 const resumeExperience: ResumeExperience[] = [
   {
     title: "Full Stack Software Engineer",
-    organization: "Showtime Networks Inc.",
+    organization: "Paramount Global.",
     employmentType: "Full-time",
     period: "Mar 2016 – Present",
     duration: "10 yrs 10 mos",
@@ -113,7 +113,7 @@ export const resumeProfile = {
   role: "Software Engineer",
   location: "New York, New York, United States",
   summary:
-    "Software engineer with project experience building responsive web applications using React, AngularJS, JavaScript, HTML, CSS, and Node.js. Selected work includes an interactive coffee-shop experience, a producer catalog, and a personal portfolio.",
+    "Software engineer with project experience building CMS systems and responsive web applications using React, TypeScript, JavaScript, HTML, CSS, and Node.js. Selected work includes an interactive coffee-shop experience, a producer catalog, and a personal portfolio.",
   linkedinUrl: "https://www.linkedin.com/in/amaka-anikwe-63828333/",
   experience: resumeExperience,
   certifications: [

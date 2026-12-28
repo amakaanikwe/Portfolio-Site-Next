@@ -39,6 +39,15 @@ export default function ResumeSection() {
       <div className={styles.inner}>
         <div className={styles.heading}>
           <h2 id="resume-title">Resume</h2>
+          <a
+            className={styles.downloadLink}
+            href="/resume.pdf"
+            download="Amaka-Anikwe-Resume.pdf"
+            aria-label="Download resume as PDF"
+            title="Download resume as PDF"
+          >
+            <span className="visually-hidden">Download resume as PDF</span>
+          </a>
         </div>
         <div
           className={`${styles.resume} ${expanded ? styles.expanded : ""}`}

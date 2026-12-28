@@ -18,7 +18,17 @@
   font-size: 0.8rem;
 }
 
-.topLink,
+.topLink {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid rgb(245 222 179 / 65%);
+  border-radius: 50%;
+  color: var(--color-wheat);
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
 .socialLink {
   min-height: 44px;
   align-content: center;
@@ -27,4 +37,8 @@
 .topLink:hover,
 .socialLink:hover {
   color: var(--color-white);
+}
+
+.topLink:hover {
+  border-color: var(--color-white);
 }

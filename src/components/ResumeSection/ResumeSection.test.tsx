@@ -11,6 +11,13 @@ describe("ResumeSection", () => {
     expect(
       screen.getByRole("heading", { level: 2, name: "Resume" }),
     ).not.toBeNull();
+    const downloadLink = screen.getByRole("link", {
+      name: "Download resume as PDF",
+    });
+    expect(downloadLink.getAttribute("href")).toBe("/resume.pdf");
+    expect(downloadLink.getAttribute("download")).toBe(
+      "Amaka-Anikwe-Resume.pdf",
+    );
     expect(screen.getByText(resumeProfile.name)).not.toBeNull();
     expect(
       screen.getAllByRole("heading", { level: 4, name: "Experience" }),
