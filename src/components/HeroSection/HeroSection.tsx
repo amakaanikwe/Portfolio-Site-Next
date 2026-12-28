@@ -1,41 +1,25 @@
 "use client";
 
-import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { useState } from "react";
+import ParallaxBackground from "@/components/ParallaxBackground/ParallaxBackground";
 import styles from "./HeroSection.module.css";
 
 export default function HeroSection() {
   const [imageStatus, setImageStatus] = useState<
     "loading" | "loaded" | "failed"
   >("loading");
-  const imageRef = useRef<HTMLImageElement>(null);
-
-  useEffect(() => {
-    const image = imageRef.current;
-    if (image?.complete) {
-      setImageStatus(image.naturalWidth > 0 ? "loaded" : "failed");
-    }
-  }, []);
 
   return (
     <header
       className={`${styles.hero} ${imageStatus === "loading" ? styles.loading : ""}`}
       id="landing"
     >
-      <Image
-        ref={imageRef}
-        className={styles.background}
+      <ParallaxBackground
         src="https://www.dropbox.com/s/iugm23ankc88e1e/landingImage_test2.jpg?raw=1"
-        alt=""
-        aria-hidden="true"
-        data-testid="landing-image"
-        width={1920}
-        height={1080}
-        sizes="100vw"
-        unoptimized
+        imageTestId="landing-image"
+        objectPosition="center 48%"
         preload
-        onLoad={() => setImageStatus("loaded")}
-        onError={() => setImageStatus("failed")}
+        onImageStatusChange={setImageStatus}
       />
       <div
         className={`${styles.content} ${imageStatus === "loaded" ? styles.contentAnimated : ""}`}

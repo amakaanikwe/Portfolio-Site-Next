@@ -1,19 +1,31 @@
 .section {
+  position: relative;
+  overflow: hidden;
   padding: clamp(4rem, 8vw, 7rem) 1.5rem;
-  background:
-    linear-gradient(90deg, rgb(6 23 29 / 94%), rgb(6 23 29 / 85%)),
-    url("https://www.dropbox.com/s/iugm23ankc88e1e/landingImage_test2.jpg?raw=1")
-      center / cover no-repeat,
-    var(--color-deep-teal);
+  isolation: isolate;
+  background-color: var(--color-deep-teal);
   color: var(--color-white);
 }
 
+.section::before {
+  position: absolute;
+  z-index: 0;
+  background: linear-gradient(90deg, rgb(6 23 29 / 94%), rgb(6 23 29 / 85%));
+  content: "";
+  inset: 0;
+}
+
 .inner {
-  display: grid;
-  width: min(var(--content-width), 100%);
-  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 1.2fr);
-  gap: clamp(2.5rem, 7vw, 6rem);
+  position: relative;
+  z-index: 1;
+  width: min(42rem, 100%);
   margin: 0 auto;
+  text-align: center;
+}
+
+.intro {
+  display: grid;
+  justify-items: center;
 }
 
 .intro h2 {
@@ -25,6 +37,7 @@
 
 .description {
   max-width: 28rem;
+  margin-inline: auto;
   color: var(--color-muted);
 }
 
@@ -34,18 +47,46 @@
   margin-top: 2rem;
   color: var(--color-muted);
   font-style: normal;
+  justify-items: center;
 }
 
 .address a {
   width: fit-content;
+  margin-inline: auto;
   color: var(--color-wheat);
   text-decoration: underline;
   text-underline-offset: 3px;
 }
 
-@media (max-width: 680px) {
-  .inner {
-    grid-template-columns: 1fr;
-    gap: 2rem;
-  }
+.address .linkedinLink {
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid rgb(245 222 179 / 65%);
+  border-radius: 50%;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1;
+  text-decoration: none;
+  transition: border-color 160ms ease, color 160ms ease;
+}
+
+.address .linkedinLink:hover {
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+
+.address .linkedinLink:focus-visible {
+  outline: 2px solid var(--color-white);
+  outline-offset: 3px;
+}
+
+.address .emailLink {
+  transition: color 160ms ease;
+}
+
+.address .emailLink:hover {
+  color: var(--color-white);
 }

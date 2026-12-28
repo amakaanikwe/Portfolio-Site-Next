@@ -4,6 +4,7 @@
   min-height: min(760px, 100svh);
   align-items: center;
   justify-items: center;
+  overflow: hidden;
   padding: calc(var(--header-height) + 4rem) 1.5rem 5rem;
   isolation: isolate;
   background-color: var(--color-deep-teal);
@@ -12,24 +13,15 @@
 
 .hero::before {
   position: absolute;
-  z-index: -1;
+  z-index: 0;
   background: linear-gradient(90deg, rgb(6 23 29 / 83%), rgb(6 23 29 / 38%));
   content: "";
   inset: 0;
 }
 
-.background {
-  position: absolute;
-  z-index: -2;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  object-position: center 48%;
-  inset: 0;
-}
-
 .content {
   position: relative;
+  z-index: 1;
 }
 
 .loading .content,
@@ -64,6 +56,7 @@
 
 .scroll {
   position: absolute;
+  z-index: 1;
   bottom: 1.5rem;
   display: grid;
   width: 44px;

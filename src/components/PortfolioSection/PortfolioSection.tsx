@@ -1,4 +1,5 @@
 import Image from "next/image";
+import ParallaxBackground from "@/components/ParallaxBackground/ParallaxBackground";
 import { projects } from "@/data/portfolio";
 import styles from "./PortfolioSection.module.css";
 
@@ -10,6 +11,7 @@ export default function PortfolioSection() {
         id="portfolio"
         aria-labelledby="portfolio-title"
       >
+        <ParallaxBackground src="https://www.dropbox.com/s/13fxofnyu4x7c42/bandw_city.jpg?raw=1" />
         <h2 id="portfolio-title">Portfolio</h2>
       </header>
       <section className={styles.projects} aria-label="Selected projects">
