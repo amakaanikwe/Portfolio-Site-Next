@@ -113,7 +113,7 @@ export const resumeProfile = {
   role: "Software Engineer",
   location: "New York, New York, United States",
   summary:
-    "Software engineer with project experience building CMS systems and responsive web applications using Angular, React, TypeScript, JavaScript, HTML, CSS, and Node.js. Selected work includes an interactive coffee-shop experience, a producer catalog, and a personal portfolio.",
+    "Software engineer with experience building CMS systems and responsive web applications using Angular, React, TypeScript, JavaScript, HTML, CSS, and Node.js. Selected work includes an interactive coffee-shop experience, a producer catalog, and a personal portfolio.",
   linkedinUrl: "https://www.linkedin.com/in/amaka-anikwe-63828333/",
   experience: resumeExperience,
   certifications: [
