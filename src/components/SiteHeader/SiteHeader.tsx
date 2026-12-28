@@ -20,11 +20,24 @@ export default function SiteHeader() {
   const activeSection = useActiveSection(sectionIds);
 
   useEffect(() => {
-    const updateScrolledState = () => setScrolled(window.scrollY > 24);
+    const updateScrolledState = () => {
+      const landing = document.getElementById("landing");
+      const landingRect = landing?.getBoundingClientRect();
+      const solidThreshold = landingRect
+        ? landingRect.top + window.scrollY + landingRect.height / 2
+        : window.innerHeight / 2;
+
+      setScrolled(window.scrollY > solidThreshold);
+    };
 
     updateScrolledState();
     window.addEventListener("scroll", updateScrolledState, { passive: true });
-    return () => window.removeEventListener("scroll", updateScrolledState);
+    window.addEventListener("resize", updateScrolledState);
+
+    return () => {
+      window.removeEventListener("scroll", updateScrolledState);
+      window.removeEventListener("resize", updateScrolledState);
+    };
   }, []);
 
   return (
