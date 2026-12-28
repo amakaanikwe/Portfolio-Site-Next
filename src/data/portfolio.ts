@@ -38,13 +38,11 @@ const resumeExperience: ResumeExperience[] = [
     duration: "10 yrs 10 mos",
     location: "New York, NY",
     details: [
-      "Implemented front-end design tasks for the Showtime Ops team’s CMS.",
-      "Used JIRA and Git to implement changes.",
-      "Became familiar with a large front-end application.",
-      "Worked with XML and metadata for video-on-demand assets.",
-      "Maintained the accuracy of metadata categories.",
-      "Tracked assets through the distribution process to meet deadlines.",
-      "Troubleshot needs from multiple departments as they arose.",
+      "Developed front-end and back-end features across multiple applications.",
+      "Set up and implemented database migrations to support application changes.",
+      "Built front-end features for an AI-powered application using WebSockets for real-time communication.",
+      "Refactored application code to improve performance and maintainability.",
+      "Implemented changes to the Paramount Ops team’s CMS using JIRA and Git.",
     ],
   },
   {
